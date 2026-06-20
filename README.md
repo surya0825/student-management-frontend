@@ -1,16 +1,112 @@
-# React + Vite
+# Student Management System - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+This is the frontend application for the Student Management System built using React, React Router, Axios, and Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application communicates with the Spring Boot backend through REST APIs and allows users to manage student records.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+* React
+* React Router
+* Axios
+* Vite
+* JavaScript
+* CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Features
+
+* Dashboard
+* Add Student
+* Edit Student
+* Delete Student
+* Routing
+* API Integration
+* Responsive User Interface
+
+---
+
+## Project Structure
+
+src
+
+├── pages
+
+│ ├── Dashboard.jsx
+
+│ ├── AddStudent.jsx
+
+│ └── EditStudent.jsx
+
+├── services
+
+│ └── api.js
+
+├── App.jsx
+
+└── main.jsx
+
+---
+
+## Screens
+
+### Dashboard
+
+* View all students
+* Edit student
+* Delete student
+
+### Add Student
+
+* Add new student details
+
+### Edit Student
+
+* Update existing student details
+
+---
+
+## Backend Connection
+
+API Base URL:
+
+http://localhost:8080
+
+Configured in:
+
+src/services/api.js
+
+---
+
+## Run Locally
+
+Clone the repository:
+
+git clone <repository-url>
+
+Navigate to project:
+
+cd student-management-system-frontend
+
+Install dependencies:
+
+npm install
+
+Start development server:
+
+npm run dev
+
+Application runs on:
+
+http://localhost:5173
+
+---
+
+## Author
+
+Surya
