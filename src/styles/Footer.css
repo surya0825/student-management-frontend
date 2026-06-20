@@ -1,0 +1,30 @@
+/* Footer Styles */
+.footer {
+    margin-top: auto;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+}
+
+.footer h5 {
+    color: #212529;
+    margin-bottom: 1rem;
+}
+
+.footer p {
+    margin-bottom: 0.5rem;
+}
+
+.footer .text-muted {
+    color: #6c757d !important;
+}
+
+@media (max-width: 768px) {
+    .footer .col-md-6 {
+        margin-bottom: 1.5rem;
+    }
+
+    .footer .text-md-end {
+        text-align: left !important;
+    }
+}
